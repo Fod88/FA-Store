@@ -1,0 +1,10 @@
+{
+    "C_Cpp.inlayHints.autoDeclarationTypes.enabled": false,
+    "editor.suggest.snippetsPreventQuickSuggestions": true,
+    "editor.quickSuggestions": {
+
+        "other": "on",
+        "comments": "on",
+        "strings": "on"
+    }
+}
