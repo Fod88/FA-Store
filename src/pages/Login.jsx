@@ -10,7 +10,7 @@ function Login () {
              <div className=" container my-5 body">
                 <h2 className="fs-1 text-center">Login</h2>
                 <hr />
-                 <form action="/action_page.php" className="col-4 m-auto my-5">
+                 <form action="/action_page.php" className="col-10 col-md-4 m-auto my-5">
                 <div className="mb-3 mt-3">
                     <label for="email" className="form-label">Email address</label>
                     <input type="email" className="form-control" id="email" placeholder="name@example.com" name="email"/>
@@ -23,7 +23,7 @@ function Login () {
                     New Here? <Link to={"/register"} className="text-info">Register</Link>
                 </div>
                 <div className="text-center my-5">
-                    <button type="submit" className="btn btn-secondary  px-4  m-auto ">Login</button>
+                    <button type="submit" className="btn btn-warning  px-4  m-auto ">Login</button>
                 </div>
             </form>
             </div>

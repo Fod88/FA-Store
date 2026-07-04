@@ -30,10 +30,10 @@ const Navbar = ()=>{
           <NavLink className = "nav-link" to = "/contact"> Contact </NavLink>
         </li>
       </ul>
-      <div className="buttons text-center  ">
-        <NavLink  to="/login" className="btn btn-outline-dark mx-2"><i className="fa fa-sign-in"></i> Login</NavLink>
-        <NavLink  to="/register" className="btn btn-outline-dark mx-2"><i className="fa fa-user-plus"></i> Register</NavLink>
-        <NavLink  to="/cart" className="btn btn-outline-dark mx-2"><i className="fa fa-shopping-cart"></i> Cart ({state.length})</NavLink>
+      <div className="button ">
+        <NavLink  to="/login" className="btn btn-outline-dark mx-2 d-md-inline d-block"><i className="fa fa-sign-in"></i> Login</NavLink>
+        <NavLink  to="/register" className="btn btn-outline-dark mx-2 d-md-inline d-block my-md-0 my-2"><i className="fa fa-user-plus"></i> Register</NavLink>
+        <NavLink  to="/cart" className="btn btn-outline-dark mx-2 d-md-inline d-block "><i className="fa fa-shopping-cart"></i> Cart ({state.length})</NavLink>
       </div>
     </div>
   </div>
